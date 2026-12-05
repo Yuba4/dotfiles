@@ -11,6 +11,7 @@
 - After code changes, run tests and lint. Fix root causes; never suppress errors to make builds pass.
 - Do not run `git commit` or `git push` unless explicitly told.
 - Before planning or implementing, consult official docs when behavior depends on specs, APIs, or current product behavior.
+- Never claim something is impossible, unsupported, or incompatible based on search snippets, secondhand articles, or memory. Verify against the official docs, source code, or issue tracker first. If it is not verified, say so explicitly ("未確認") instead of stating a conclusion.
 - For settings, keymaps, and keybindings, inspect relevant local config first.
 - When evidence or sources are requested, add a trailing `Sources:` section. Prefer official docs, RFCs, and standards; then docs that cite primary sources.
 
